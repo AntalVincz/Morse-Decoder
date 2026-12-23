@@ -2,7 +2,7 @@
 
 Morse Decoder is a free, offline Windows application that decodes Morse (CW) from a live audio input or a WAV/OGG recording. It shows the incoming and filtered signals while you tune the decoder and displays the decoded text as it arrives.
 
-![Morse Decoder 1.2.0 showing the Hungarian interface, oscilloscope, spectrum display, and decoded text](docs/morse-decoder-screenshot.png)
+![Morse Decoder 1.2.0 showing the Hungarian interface, oscilloscope, spectrum display, and decoded text](./morse-decoder-screenshot.png)
 
 ## Download and run
 
