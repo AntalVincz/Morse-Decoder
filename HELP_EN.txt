@@ -1,0 +1,38 @@
+MORSE DECODER 1.2 — USER GUIDE
+
+QUICK START
+
+To try the decoder, click Start test signal. With the default settings, the decoded text should read CQ CQ DE HA5ABC SOS 123. Save test signal creates a WAV or OGG file. Test noise affects only the generated signal.
+
+For a recording, select Audio source → Open WAV / OGG, then Decode file. Enable Decode file as fast as possible to process without waiting for playback timing. For multi-channel recordings, the decoder reads the first audio channel.
+
+For live reception, choose an audio input, then click Start live reception. The decoder accepts a microphone, a line input or a virtual audio cable. To receive sound from another program, use Stereo Mix if your device offers it or route the audio into a virtual cable. The decoder does not play sound through the speakers.
+
+TUNING AND SPEED
+
+Start with 800 Hz center frequency, 200 Hz bandwidth, 20 WPM and −42 dBFS squelch. Tune the center frequency to the received CW tone, then set the initial speed close to the sender's rate.
+
+• Center frequency (300–1500 Hz) and bandwidth (50–1000 Hz) define the passband. At 800 Hz and 200 Hz, it spans 700–900 Hz.
+• Squelch (−80 to −6 dBFS) controls the minimum signal level. Use a more negative value for weak signals or a less negative value to reject more noise. Adaptive squelch adds a threshold based on measured noise.
+• Frequency, bandwidth and squelch can be adjusted during reception. Set the initial speed (5–60 WPM) and automatic speed tracking before starting reception. Tracking uses the timing of dots and dashes to refine the initial speed.
+• Enable AFC after putting the tone inside the passband. AFC follows a stable peak within that band and retains the last tuned frequency when the signal is lost. You can turn AFC on or off during reception.
+
+READING THE DISPLAYS
+
+The oscilloscope shows 50 ms of input and filtered audio. The traces are scaled automatically. Compare the dBFS readouts to see actual signal levels. If the clipping warning appears, reduce the input level.
+
+The spectrum shows incoming audio in blue and filtered audio in green. The shaded region marks the passband, and the dashed line marks the center frequency. The peak readout gives the strongest prominent peak and its offset from the center.
+
+WORKING WITH DECODED TEXT
+
+Edit the decoded text directly, use Copy to put it on the clipboard, or use Save text… (Ctrl+S) to save it as UTF-8. Each new reception starts on a new line when text is already present. Stop discards an incomplete character. The replacement character � indicates an unrecognized dot-and-dash sequence.
+
+The optional ORIGAMISAT CW converter opens in a separate window. Use Copy to transfer a complete decoded telemetry line into it. The converter requires the cw_converter folder with cw_converter.exe alongside the packaged decoder.
+
+TROUBLESHOOTING
+
+If the input does not open, refresh the device list, check Windows microphone access, and try another audio backend for the same device if available. Run the built-in test signal to check decoding independently of the input device. Short audio dropouts are counted and reception resumes automatically.
+
+If decoding is inaccurate, use the spectrum to verify that the tone is inside the passband, match the initial speed to the sender, and adjust squelch. For fast sending, try a wider passband. The decoder expects a single CW tone and standard Morse timing.
+
+Choose Language → Magyar to switch to Hungarian. The selected language is used at the next launch. Press F1 to open this guide or Esc to close it.
